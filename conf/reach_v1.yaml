@@ -1,0 +1,49 @@
+# Toy closed-loop reach suite, version 1.
+#
+# Versioned as a file and never edited in place: changing a tolerance or an
+# episode count silently invalidates every earlier comparison. To change a task,
+# add reach_v2.yaml.
+#
+# Every policy run on this suite sees the same (task, seed) episodes, so any two
+# runs can be compared pairwise. Difficulty is set in metres of end-effector
+# travel and in tolerance.
+
+name: reach_v1
+episodes_per_task: 60
+seed_base: 1000
+
+tasks:
+  - task_id: reach_near
+    # Easy case. A policy that fails here is broken, not merely weak.
+    goal_distance_min: 0.15
+    goal_distance_max: 0.30
+    position_tolerance: 0.05
+    max_steps: 120
+    requires_grasp: false
+
+  - task_id: reach_far
+    # Needs sustained motion in a consistent direction over many steps.
+    goal_distance_min: 0.35
+    goal_distance_max: 0.55
+    position_tolerance: 0.05
+    max_steps: 200
+    requires_grasp: false
+
+  - task_id: reach_precise
+    # Same distances as reach_near, a third of the tolerance. Separates
+    # policies that approach the goal from policies that settle on it.
+    goal_distance_min: 0.15
+    goal_distance_max: 0.30
+    position_tolerance: 0.015
+    max_steps: 150
+    requires_grasp: false
+
+  - task_id: reach_and_close
+    # Reach and close the gripper while holding the goal. There is no object
+    # and no contact model, so this tests gripper timing only, not grasping.
+    goal_distance_min: 0.20
+    goal_distance_max: 0.40
+    position_tolerance: 0.05
+    max_steps: 180
+    requires_grasp: true
+    grasp_threshold: 0.3

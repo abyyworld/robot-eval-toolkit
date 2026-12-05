@@ -1,0 +1,337 @@
+{
+  "n_per_defect": 100,
+  "seed": 0,
+  "flag_thresholds": {
+    "dropped_frame_rate": 0.05,
+    "timing_jitter": 0.3,
+    "nan_fraction": 0.01,
+    "idle_fraction": 0.5,
+    "action_saturation": 0.2,
+    "jerk_spike_rate": 0.03,
+    "gripper_chatter_hz": 0.6,
+    "tracking_error": 0.02,
+    "duration_zabs": 2.5
+  },
+  "by_defect": {
+    "clean": {
+      "n": 100,
+      "flag_rate": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.0,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.0,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.0,
+        "tracking_error": 0.0,
+        "duration_zabs": 0.0
+      },
+      "any_flag_rate": 0.0,
+      "median_value": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.0279652431844283,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.011696306429548563,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.2657719380134739,
+        "tracking_error": 0.00040110822091488107,
+        "duration_zabs": 0.7224880546857106
+      },
+      "tiers": {
+        "gold": 100,
+        "silver": 0,
+        "reject": 0
+      },
+      "mean_score": 97.71199999999999
+    },
+    "dropped_frames": {
+      "n": 100,
+      "flag_rate": {
+        "dropped_frame_rate": 0.95,
+        "timing_jitter": 0.0,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.0,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.0,
+        "tracking_error": 0.0,
+        "duration_zabs": 0.0
+      },
+      "any_flag_rate": 0.95,
+      "median_value": {
+        "dropped_frame_rate": 0.13797204876598274,
+        "timing_jitter": 0.027860507535356495,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.012903762903762904,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.26234447755392964,
+        "tracking_error": 0.0003972415467216921,
+        "duration_zabs": 0.6703328469351972
+      },
+      "tiers": {
+        "gold": 10,
+        "silver": 89,
+        "reject": 1
+      },
+      "mean_score": 82.5391
+    },
+    "timing_jitter": {
+      "n": 100,
+      "flag_rate": {
+        "dropped_frame_rate": 0.99,
+        "timing_jitter": 0.97,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.0,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.0,
+        "tracking_error": 0.0,
+        "duration_zabs": 0.0
+      },
+      "any_flag_rate": 1.0,
+      "median_value": {
+        "dropped_frame_rate": 0.13391812865497077,
+        "timing_jitter": 0.3774598379299364,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.01482213438735178,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.26361140957269247,
+        "tracking_error": 0.00039956895898610894,
+        "duration_zabs": 0.5486858524626601
+      },
+      "tiers": {
+        "gold": 0,
+        "silver": 100,
+        "reject": 0
+      },
+      "mean_score": 75.2358
+    },
+    "sensor_nan": {
+      "n": 100,
+      "flag_rate": {
+        "dropped_frame_rate": 0.98,
+        "timing_jitter": 0.0,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.0,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.0,
+        "tracking_error": 0.0,
+        "duration_zabs": 0.0
+      },
+      "any_flag_rate": 0.98,
+      "median_value": {
+        "dropped_frame_rate": 0.09935831516597424,
+        "timing_jitter": 0.02786478990668809,
+        "nan_fraction": 0.006623887677731617,
+        "idle_fraction": 0.012751786874593891,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.27301845313032364,
+        "tracking_error": 0.00039936139752505333,
+        "duration_zabs": 0.5339760202348528
+      },
+      "tiers": {
+        "gold": 20,
+        "silver": 80,
+        "reject": 0
+      },
+      "mean_score": 81.631
+    },
+    "idle": {
+      "n": 100,
+      "flag_rate": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.0,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.47,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.07,
+        "gripper_chatter_hz": 0.0,
+        "tracking_error": 0.0,
+        "duration_zabs": 0.0
+      },
+      "any_flag_rate": 0.53,
+      "median_value": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.02824827213779567,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.4898873354146871,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.018927633150226893,
+        "gripper_chatter_hz": 0.27033985888782974,
+        "tracking_error": 0.00039892902792335776,
+        "duration_zabs": 0.6077913934158953
+      },
+      "tiers": {
+        "gold": 49,
+        "silver": 51,
+        "reject": 0
+      },
+      "mean_score": 85.34660000000004
+    },
+    "saturation": {
+      "n": 100,
+      "flag_rate": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.0,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.0,
+        "action_saturation": 0.95,
+        "jerk_spike_rate": 0.01,
+        "gripper_chatter_hz": 0.0,
+        "tracking_error": 0.01,
+        "duration_zabs": 0.0
+      },
+      "any_flag_rate": 0.95,
+      "median_value": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.02805775110064565,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.0,
+        "action_saturation": 0.4487847222222222,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.26226693237315557,
+        "tracking_error": 0.008261879279582926,
+        "duration_zabs": 0.5588472871849793
+      },
+      "tiers": {
+        "gold": 15,
+        "silver": 85,
+        "reject": 0
+      },
+      "mean_score": 82.5205
+    },
+    "tracker_glitch": {
+      "n": 100,
+      "flag_rate": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.0,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.0,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.0,
+        "tracking_error": 0.0,
+        "duration_zabs": 0.0
+      },
+      "any_flag_rate": 0.0,
+      "median_value": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.028382567927955432,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.014814814814814815,
+        "action_saturation": 0.006430934656741109,
+        "jerk_spike_rate": 0.013157894736842105,
+        "gripper_chatter_hz": 0.2605281562886608,
+        "tracking_error": 0.000598491796314453,
+        "duration_zabs": 0.5493185872540132
+      },
+      "tiers": {
+        "gold": 100,
+        "silver": 0,
+        "reject": 0
+      },
+      "mean_score": 95.54969999999997
+    },
+    "gripper_chatter": {
+      "n": 100,
+      "flag_rate": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.0,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.0,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.69,
+        "tracking_error": 0.0,
+        "duration_zabs": 0.0
+      },
+      "any_flag_rate": 0.69,
+      "median_value": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.0281302322198881,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.012579113924050634,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.7363324175107893,
+        "tracking_error": 0.00040094313214061547,
+        "duration_zabs": 0.7201238775281821
+      },
+      "tiers": {
+        "gold": 100,
+        "silver": 0,
+        "reject": 0
+      },
+      "mean_score": 93.9068
+    },
+    "follower_lag": {
+      "n": 100,
+      "flag_rate": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.0,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.0,
+        "action_saturation": 0.03,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.0,
+        "tracking_error": 0.0,
+        "duration_zabs": 0.0
+      },
+      "any_flag_rate": 0.03,
+      "median_value": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.028341861821265746,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.010256410256410256,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.260588143877623,
+        "tracking_error": 0.005598749966777065,
+        "duration_zabs": 0.5369495174045642
+      },
+      "tiers": {
+        "gold": 97,
+        "silver": 3,
+        "reject": 0
+      },
+      "mean_score": 94.6733
+    },
+    "duration_outlier": {
+      "n": 100,
+      "flag_rate": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.0,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.0,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.01,
+        "gripper_chatter_hz": 0.54,
+        "tracking_error": 0.0,
+        "duration_zabs": 0.83
+      },
+      "any_flag_rate": 1.0,
+      "median_value": {
+        "dropped_frame_rate": 0.0,
+        "timing_jitter": 0.027740445139095734,
+        "nan_fraction": 0.0,
+        "idle_fraction": 0.011018671087613598,
+        "action_saturation": 0.0,
+        "jerk_spike_rate": 0.0,
+        "gripper_chatter_hz": 0.7021876686783822,
+        "tracking_error": 0.0003997953121264511,
+        "duration_zabs": 2.981993293759934
+      },
+      "tiers": {
+        "gold": 99,
+        "silver": 1,
+        "reject": 0
+      },
+      "mean_score": 92.24879999999999
+    }
+  }
+}

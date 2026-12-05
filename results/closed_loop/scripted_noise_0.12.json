@@ -1,0 +1,2204 @@
+{
+  "benchmark": "reach_v1",
+  "policy": "scripted+noise:0.12",
+  "metadata": {
+    "episodes_per_task": 60,
+    "seed_base": 1000,
+    "n_tasks": 4
+  },
+  "overall_success_rate": 0.55,
+  "tasks": [
+    {
+      "task_id": "reach_near",
+      "success_rate": 1.0,
+      "mean_steps_on_success": 40.666666666666664,
+      "mean_path_efficiency": 0.3275773000794237,
+      "episodes": [
+        {
+          "task_id": "reach_near",
+          "seed": 10878,
+          "success": true,
+          "steps": 26,
+          "final_distance": 0.04307366733030449,
+          "path_efficiency": 0.5222604789452279,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10879,
+          "success": true,
+          "steps": 35,
+          "final_distance": 0.025005436428271417,
+          "path_efficiency": 0.44513571497851073,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10880,
+          "success": true,
+          "steps": 26,
+          "final_distance": 0.00684065987322817,
+          "path_efficiency": 0.5267235095535191,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10881,
+          "success": true,
+          "steps": 46,
+          "final_distance": 0.021683091348560998,
+          "path_efficiency": 0.2114997892523696,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10882,
+          "success": true,
+          "steps": 38,
+          "final_distance": 0.025410713729911737,
+          "path_efficiency": 0.33372183504802344,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10883,
+          "success": true,
+          "steps": 44,
+          "final_distance": 0.016236190774738073,
+          "path_efficiency": 0.28895988701078107,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10884,
+          "success": true,
+          "steps": 28,
+          "final_distance": 0.01606949311050608,
+          "path_efficiency": 0.3800612394625521,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10885,
+          "success": true,
+          "steps": 102,
+          "final_distance": 0.0492449658029322,
+          "path_efficiency": 0.08698847295065873,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10886,
+          "success": true,
+          "steps": 50,
+          "final_distance": 0.025125563343491735,
+          "path_efficiency": 0.18179225311279168,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10887,
+          "success": true,
+          "steps": 23,
+          "final_distance": 0.04223653769403119,
+          "path_efficiency": 0.5629964048424775,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10888,
+          "success": true,
+          "steps": 85,
+          "final_distance": 0.008237260667563983,
+          "path_efficiency": 0.1578935556423919,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10889,
+          "success": true,
+          "steps": 39,
+          "final_distance": 0.016659514312784025,
+          "path_efficiency": 0.28302692183369227,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10890,
+          "success": true,
+          "steps": 17,
+          "final_distance": 0.02852064555057854,
+          "path_efficiency": 0.7234557557038714,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10891,
+          "success": true,
+          "steps": 58,
+          "final_distance": 0.03467328706452867,
+          "path_efficiency": 0.18922378155684472,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10892,
+          "success": true,
+          "steps": 35,
+          "final_distance": 0.025844046989714226,
+          "path_efficiency": 0.2707317602886978,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10893,
+          "success": true,
+          "steps": 31,
+          "final_distance": 0.012545154532713676,
+          "path_efficiency": 0.37690383574476893,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10894,
+          "success": true,
+          "steps": 68,
+          "final_distance": 0.02310260351925898,
+          "path_efficiency": 0.14688710623927556,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10895,
+          "success": true,
+          "steps": 33,
+          "final_distance": 0.03116242264697565,
+          "path_efficiency": 0.24631065637840702,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10896,
+          "success": true,
+          "steps": 24,
+          "final_distance": 0.04316045318375025,
+          "path_efficiency": 0.3281281437690743,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10897,
+          "success": true,
+          "steps": 36,
+          "final_distance": 0.046538481253193535,
+          "path_efficiency": 0.26880975088032905,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10898,
+          "success": true,
+          "steps": 41,
+          "final_distance": 0.03290799612966717,
+          "path_efficiency": 0.32679706542230413,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10899,
+          "success": true,
+          "steps": 15,
+          "final_distance": 0.010407722732003202,
+          "path_efficiency": 0.43317384450136365,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10900,
+          "success": true,
+          "steps": 65,
+          "final_distance": 0.019996911338601323,
+          "path_efficiency": 0.15936568686816321,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10901,
+          "success": true,
+          "steps": 26,
+          "final_distance": 0.0046608948938579925,
+          "path_efficiency": 0.27650400606068876,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10902,
+          "success": true,
+          "steps": 35,
+          "final_distance": 0.027708350299401552,
+          "path_efficiency": 0.34822153020621305,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10903,
+          "success": true,
+          "steps": 33,
+          "final_distance": 0.03764100205336454,
+          "path_efficiency": 0.3871853993635967,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10904,
+          "success": true,
+          "steps": 44,
+          "final_distance": 0.04426128847034888,
+          "path_efficiency": 0.19998485074891134,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10905,
+          "success": true,
+          "steps": 100,
+          "final_distance": 0.04759271215813031,
+          "path_efficiency": 0.14378531116739157,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10906,
+          "success": true,
+          "steps": 13,
+          "final_distance": 0.026738234875139304,
+          "path_efficiency": 0.659781574310125,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10907,
+          "success": true,
+          "steps": 49,
+          "final_distance": 0.02172553769916547,
+          "path_efficiency": 0.26370397090657355,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10908,
+          "success": true,
+          "steps": 27,
+          "final_distance": 0.01832910696959633,
+          "path_efficiency": 0.35983955582060073,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10909,
+          "success": true,
+          "steps": 51,
+          "final_distance": 0.002321476634275947,
+          "path_efficiency": 0.25829973274713763,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10910,
+          "success": true,
+          "steps": 63,
+          "final_distance": 0.04912979399670668,
+          "path_efficiency": 0.18638825814968563,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10911,
+          "success": true,
+          "steps": 29,
+          "final_distance": 0.022465185312908555,
+          "path_efficiency": 0.3112567649146175,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10912,
+          "success": true,
+          "steps": 39,
+          "final_distance": 0.013227931220538686,
+          "path_efficiency": 0.2767511383526518,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10913,
+          "success": true,
+          "steps": 49,
+          "final_distance": 0.031199669751207137,
+          "path_efficiency": 0.27272609651162927,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10914,
+          "success": true,
+          "steps": 45,
+          "final_distance": 0.02276218191729587,
+          "path_efficiency": 0.20075619367508588,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10915,
+          "success": true,
+          "steps": 49,
+          "final_distance": 0.014879335351180715,
+          "path_efficiency": 0.17639638103422045,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10916,
+          "success": true,
+          "steps": 33,
+          "final_distance": 0.019161206294597374,
+          "path_efficiency": 0.32926654882182266,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10917,
+          "success": true,
+          "steps": 63,
+          "final_distance": 0.037349488632296715,
+          "path_efficiency": 0.15083095298743374,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10918,
+          "success": true,
+          "steps": 60,
+          "final_distance": 0.023211780395924864,
+          "path_efficiency": 0.19138573921797414,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10919,
+          "success": true,
+          "steps": 22,
+          "final_distance": 0.010408082591110923,
+          "path_efficiency": 0.5567262746427073,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10920,
+          "success": true,
+          "steps": 20,
+          "final_distance": 0.046462506683279683,
+          "path_efficiency": 0.591378835144212,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10921,
+          "success": true,
+          "steps": 58,
+          "final_distance": 0.02648031223558143,
+          "path_efficiency": 0.22679458612680345,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10922,
+          "success": true,
+          "steps": 65,
+          "final_distance": 0.011940534656826476,
+          "path_efficiency": 0.2098104802201134,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10923,
+          "success": true,
+          "steps": 23,
+          "final_distance": 0.014465294597434246,
+          "path_efficiency": 0.5255070858704115,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10924,
+          "success": true,
+          "steps": 46,
+          "final_distance": 0.03426329281197313,
+          "path_efficiency": 0.24001973507834018,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10925,
+          "success": true,
+          "steps": 26,
+          "final_distance": 0.0488890354161535,
+          "path_efficiency": 0.4279771413998861,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10926,
+          "success": true,
+          "steps": 34,
+          "final_distance": 0.03555380202429916,
+          "path_efficiency": 0.309588065852874,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10927,
+          "success": true,
+          "steps": 26,
+          "final_distance": 0.04112811715459282,
+          "path_efficiency": 0.5348317867397894,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10928,
+          "success": true,
+          "steps": 28,
+          "final_distance": 0.03727658355425213,
+          "path_efficiency": 0.5492324801685126,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10929,
+          "success": true,
+          "steps": 16,
+          "final_distance": 0.018455080100213832,
+          "path_efficiency": 0.6895415644885298,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10930,
+          "success": true,
+          "steps": 33,
+          "final_distance": 0.023635547820303117,
+          "path_efficiency": 0.3390670049125148,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10931,
+          "success": true,
+          "steps": 35,
+          "final_distance": 0.03205816407049664,
+          "path_efficiency": 0.1966603072093551,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10932,
+          "success": true,
+          "steps": 33,
+          "final_distance": 0.045012146780693305,
+          "path_efficiency": 0.3189298536926632,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10933,
+          "success": true,
+          "steps": 51,
+          "final_distance": 0.005712881293114162,
+          "path_efficiency": 0.2097753735316414,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10934,
+          "success": true,
+          "steps": 34,
+          "final_distance": 0.005815276555962953,
+          "path_efficiency": 0.2984630289922337,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10935,
+          "success": true,
+          "steps": 29,
+          "final_distance": 0.03217385829055359,
+          "path_efficiency": 0.35448861455223885,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10936,
+          "success": true,
+          "steps": 43,
+          "final_distance": 0.021815129699464437,
+          "path_efficiency": 0.31195694437722754,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_near",
+          "seed": 10937,
+          "success": true,
+          "steps": 45,
+          "final_distance": 0.007010477652864184,
+          "path_efficiency": 0.3199773867829112,
+          "timed_out": false
+        }
+      ]
+    },
+    {
+      "task_id": "reach_far",
+      "success_rate": 1.0,
+      "mean_steps_on_success": 44.21666666666667,
+      "mean_path_efficiency": 0.42538147881375116,
+      "episodes": [
+        {
+          "task_id": "reach_far",
+          "seed": 4757,
+          "success": true,
+          "steps": 42,
+          "final_distance": 0.024446218623786573,
+          "path_efficiency": 0.5455980305603636,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4758,
+          "success": true,
+          "steps": 41,
+          "final_distance": 0.020304538404905058,
+          "path_efficiency": 0.38467763559234996,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4759,
+          "success": true,
+          "steps": 45,
+          "final_distance": 0.006552796099945745,
+          "path_efficiency": 0.4425229548995533,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4760,
+          "success": true,
+          "steps": 34,
+          "final_distance": 0.011329401899054127,
+          "path_efficiency": 0.4558635712306443,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4761,
+          "success": true,
+          "steps": 59,
+          "final_distance": 0.049789221829963745,
+          "path_efficiency": 0.28290138766537476,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4762,
+          "success": true,
+          "steps": 75,
+          "final_distance": 0.004825722317649205,
+          "path_efficiency": 0.22339464110425553,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4763,
+          "success": true,
+          "steps": 61,
+          "final_distance": 0.012210772686730976,
+          "path_efficiency": 0.2652392549694029,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4764,
+          "success": true,
+          "steps": 56,
+          "final_distance": 0.010801286289640657,
+          "path_efficiency": 0.3909354031888427,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4765,
+          "success": true,
+          "steps": 43,
+          "final_distance": 0.027693409094099317,
+          "path_efficiency": 0.42753958950184867,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4766,
+          "success": true,
+          "steps": 26,
+          "final_distance": 0.019248571494521798,
+          "path_efficiency": 0.6346004734288632,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4767,
+          "success": true,
+          "steps": 48,
+          "final_distance": 0.009388348091888352,
+          "path_efficiency": 0.49868213735311734,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4768,
+          "success": true,
+          "steps": 56,
+          "final_distance": 0.02440562752049537,
+          "path_efficiency": 0.291512139964857,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4769,
+          "success": true,
+          "steps": 36,
+          "final_distance": 0.02885486402398733,
+          "path_efficiency": 0.44835022916303247,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4770,
+          "success": true,
+          "steps": 52,
+          "final_distance": 0.013416495075701787,
+          "path_efficiency": 0.2975470796105572,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4771,
+          "success": true,
+          "steps": 49,
+          "final_distance": 0.02898774879668656,
+          "path_efficiency": 0.3693345576961132,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4772,
+          "success": true,
+          "steps": 23,
+          "final_distance": 0.027285381477882217,
+          "path_efficiency": 0.6502334477112132,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4773,
+          "success": true,
+          "steps": 36,
+          "final_distance": 0.03639168495524461,
+          "path_efficiency": 0.4214895853664903,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4774,
+          "success": true,
+          "steps": 31,
+          "final_distance": 0.0053615038329020235,
+          "path_efficiency": 0.523977963841204,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4775,
+          "success": true,
+          "steps": 42,
+          "final_distance": 0.00784484939358951,
+          "path_efficiency": 0.4158124823957617,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4776,
+          "success": true,
+          "steps": 38,
+          "final_distance": 0.0209226356188985,
+          "path_efficiency": 0.45259105543631484,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4777,
+          "success": true,
+          "steps": 55,
+          "final_distance": 0.02253291132527318,
+          "path_efficiency": 0.3338952591008526,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4778,
+          "success": true,
+          "steps": 43,
+          "final_distance": 0.0066921872566963764,
+          "path_efficiency": 0.41201189277034667,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4779,
+          "success": true,
+          "steps": 22,
+          "final_distance": 0.028120341869357305,
+          "path_efficiency": 0.7621733796057513,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4780,
+          "success": true,
+          "steps": 48,
+          "final_distance": 0.01933652381968831,
+          "path_efficiency": 0.3560150752456552,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4781,
+          "success": true,
+          "steps": 34,
+          "final_distance": 0.02819695770132797,
+          "path_efficiency": 0.5373417348967099,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4782,
+          "success": true,
+          "steps": 46,
+          "final_distance": 0.007518990323175768,
+          "path_efficiency": 0.4482837697413678,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4783,
+          "success": true,
+          "steps": 86,
+          "final_distance": 0.012605803356432884,
+          "path_efficiency": 0.2509135001123025,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4784,
+          "success": true,
+          "steps": 32,
+          "final_distance": 0.01871167433683277,
+          "path_efficiency": 0.5221690281055082,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4785,
+          "success": true,
+          "steps": 56,
+          "final_distance": 0.015245052926151883,
+          "path_efficiency": 0.33871555071436116,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4786,
+          "success": true,
+          "steps": 44,
+          "final_distance": 0.04027716901321713,
+          "path_efficiency": 0.37604517349626704,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4787,
+          "success": true,
+          "steps": 52,
+          "final_distance": 0.013329916512325419,
+          "path_efficiency": 0.3598858861532297,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4788,
+          "success": true,
+          "steps": 54,
+          "final_distance": 0.024081080831444033,
+          "path_efficiency": 0.41901630851089666,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4789,
+          "success": true,
+          "steps": 36,
+          "final_distance": 0.048088424841954476,
+          "path_efficiency": 0.4446724269181574,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4790,
+          "success": true,
+          "steps": 33,
+          "final_distance": 0.018097530936592863,
+          "path_efficiency": 0.5055099876226111,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4791,
+          "success": true,
+          "steps": 33,
+          "final_distance": 0.019961899206953123,
+          "path_efficiency": 0.5894015931650575,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4792,
+          "success": true,
+          "steps": 45,
+          "final_distance": 0.030516553216666395,
+          "path_efficiency": 0.3684750466061285,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4793,
+          "success": true,
+          "steps": 35,
+          "final_distance": 0.005870432805757104,
+          "path_efficiency": 0.5436501964967088,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4794,
+          "success": true,
+          "steps": 37,
+          "final_distance": 0.027693850054907446,
+          "path_efficiency": 0.4413522526626802,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4795,
+          "success": true,
+          "steps": 63,
+          "final_distance": 0.017957334226206552,
+          "path_efficiency": 0.325370255758406,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4796,
+          "success": true,
+          "steps": 46,
+          "final_distance": 0.008798896555103474,
+          "path_efficiency": 0.3869773273286453,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4797,
+          "success": true,
+          "steps": 49,
+          "final_distance": 0.014264162414134808,
+          "path_efficiency": 0.3164733416398255,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4798,
+          "success": true,
+          "steps": 22,
+          "final_distance": 0.027948315579011045,
+          "path_efficiency": 0.7037883732463027,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4799,
+          "success": true,
+          "steps": 67,
+          "final_distance": 0.026762408122087373,
+          "path_efficiency": 0.2668748480485829,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4800,
+          "success": true,
+          "steps": 49,
+          "final_distance": 0.017374245299802513,
+          "path_efficiency": 0.36046199266536216,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4801,
+          "success": true,
+          "steps": 57,
+          "final_distance": 0.030028915564571677,
+          "path_efficiency": 0.3096016789179426,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4802,
+          "success": true,
+          "steps": 47,
+          "final_distance": 0.021537295213922197,
+          "path_efficiency": 0.38441766405503786,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4803,
+          "success": true,
+          "steps": 41,
+          "final_distance": 0.026638483942238514,
+          "path_efficiency": 0.3632579983874393,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4804,
+          "success": true,
+          "steps": 40,
+          "final_distance": 0.03123671266944075,
+          "path_efficiency": 0.4359926120043018,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4805,
+          "success": true,
+          "steps": 29,
+          "final_distance": 0.021147937071218145,
+          "path_efficiency": 0.5205847182253088,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4806,
+          "success": true,
+          "steps": 30,
+          "final_distance": 0.023344242915310395,
+          "path_efficiency": 0.5362302060684718,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4807,
+          "success": true,
+          "steps": 43,
+          "final_distance": 0.032850664871838964,
+          "path_efficiency": 0.35192097139459494,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4808,
+          "success": true,
+          "steps": 58,
+          "final_distance": 0.02683443116880133,
+          "path_efficiency": 0.3623436486691525,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4809,
+          "success": true,
+          "steps": 42,
+          "final_distance": 0.047186597444906886,
+          "path_efficiency": 0.3922873955055262,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4810,
+          "success": true,
+          "steps": 44,
+          "final_distance": 0.020299360120565005,
+          "path_efficiency": 0.38840418177537195,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4811,
+          "success": true,
+          "steps": 38,
+          "final_distance": 0.007070544702682237,
+          "path_efficiency": 0.4627552009824153,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4812,
+          "success": true,
+          "steps": 48,
+          "final_distance": 0.035633541104007425,
+          "path_efficiency": 0.3778438578784594,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4813,
+          "success": true,
+          "steps": 24,
+          "final_distance": 0.02790939903707458,
+          "path_efficiency": 0.6349541766854591,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4814,
+          "success": true,
+          "steps": 63,
+          "final_distance": 0.006227712778880016,
+          "path_efficiency": 0.26078126225137116,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4815,
+          "success": true,
+          "steps": 43,
+          "final_distance": 0.030407077216590913,
+          "path_efficiency": 0.375601822237888,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_far",
+          "seed": 4816,
+          "success": true,
+          "steps": 26,
+          "final_distance": 0.029637253824063698,
+          "path_efficiency": 0.5736335124944576,
+          "timed_out": false
+        }
+      ]
+    },
+    {
+      "task_id": "reach_precise",
+      "success_rate": 0.2,
+      "mean_steps_on_success": 89.0,
+      "mean_path_efficiency": 0.13822180276127574,
+      "episodes": [
+        {
+          "task_id": "reach_precise",
+          "seed": 4841,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.011593540635081645,
+          "path_efficiency": 0.0970092685230748,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4842,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.032953733118509625,
+          "path_efficiency": 0.054141945877124904,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4843,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.032637860360275384,
+          "path_efficiency": 0.06584411159463367,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4844,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.024659613696627482,
+          "path_efficiency": 0.060289113882647,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4845,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.01516566618235494,
+          "path_efficiency": 0.07417205967226248,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4846,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.03712494319219072,
+          "path_efficiency": 0.05538382897782942,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4847,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.05906865076381173,
+          "path_efficiency": 0.08332742115770439,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4848,
+          "success": true,
+          "steps": 102,
+          "final_distance": 0.009240883313672213,
+          "path_efficiency": 0.10901223347705805,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4849,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.02942117399161739,
+          "path_efficiency": 0.06138861259094043,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4850,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.015103722037311194,
+          "path_efficiency": 0.06395198288627131,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4851,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.046789761420865154,
+          "path_efficiency": 0.10366136647344276,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4852,
+          "success": true,
+          "steps": 76,
+          "final_distance": 0.009256626944906143,
+          "path_efficiency": 0.13363915685872085,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4853,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.07355602592496994,
+          "path_efficiency": 0.044449384071177774,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4854,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.03581511304288303,
+          "path_efficiency": 0.06566576846222304,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4855,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.025387513828539144,
+          "path_efficiency": 0.061390211776336266,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4856,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.02332211508009175,
+          "path_efficiency": 0.0801912831799088,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4857,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.035764232843302414,
+          "path_efficiency": 0.09364640404489447,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4858,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.03482661039382149,
+          "path_efficiency": 0.08400110489757186,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4859,
+          "success": true,
+          "steps": 60,
+          "final_distance": 0.014126913175038749,
+          "path_efficiency": 0.14395849254587353,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4860,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.04408509200458951,
+          "path_efficiency": 0.05033853472211248,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4861,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.015992569106634876,
+          "path_efficiency": 0.09478958399886767,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4862,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.030448213925918195,
+          "path_efficiency": 0.07083780840565461,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4863,
+          "success": true,
+          "steps": 73,
+          "final_distance": 0.01118866084682363,
+          "path_efficiency": 0.17495742090399394,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4864,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.013778652624030524,
+          "path_efficiency": 0.07907901760450894,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4865,
+          "success": true,
+          "steps": 61,
+          "final_distance": 0.009919662988790531,
+          "path_efficiency": 0.20587680180566326,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4866,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.007109447276478608,
+          "path_efficiency": 0.10692248543744014,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4867,
+          "success": true,
+          "steps": 111,
+          "final_distance": 0.0037534923740966276,
+          "path_efficiency": 0.14490106026925523,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4868,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.03472328259589067,
+          "path_efficiency": 0.04622577794841546,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4869,
+          "success": true,
+          "steps": 117,
+          "final_distance": 0.0035254021657178058,
+          "path_efficiency": 0.08235565550542306,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4870,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.008877887781566092,
+          "path_efficiency": 0.08732337358389002,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4871,
+          "success": true,
+          "steps": 104,
+          "final_distance": 0.01184691066813297,
+          "path_efficiency": 0.12386298743918084,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4872,
+          "success": true,
+          "steps": 114,
+          "final_distance": 0.009717920803404856,
+          "path_efficiency": 0.07879130331685369,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4873,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.051962273344405646,
+          "path_efficiency": 0.06539738126731641,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4874,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.03698761208741292,
+          "path_efficiency": 0.08296272675156041,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4875,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.008950412595607013,
+          "path_efficiency": 0.10343108917256444,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4876,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.03657008302445091,
+          "path_efficiency": 0.10422862373930013,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4877,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.030758319421945218,
+          "path_efficiency": 0.08581124860113923,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4878,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.016995140654268714,
+          "path_efficiency": 0.08630859601159946,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4879,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.009286582168133956,
+          "path_efficiency": 0.10160794327895274,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4880,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.011389453518540074,
+          "path_efficiency": 0.07968196932639775,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4881,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.018079614064209368,
+          "path_efficiency": 0.061252381705002676,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4882,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.04068148855282344,
+          "path_efficiency": 0.05332255002389704,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4883,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.0406338953288476,
+          "path_efficiency": 0.04809493127112293,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4884,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.06312637104442294,
+          "path_efficiency": 0.05470881813351414,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4885,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.0374329344739379,
+          "path_efficiency": 0.0873460487215935,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4886,
+          "success": true,
+          "steps": 96,
+          "final_distance": 0.008255608455623824,
+          "path_efficiency": 0.17906396097258231,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4887,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.027938001094030745,
+          "path_efficiency": 0.07149568127919727,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4888,
+          "success": true,
+          "steps": 71,
+          "final_distance": 0.013059705773144019,
+          "path_efficiency": 0.18215124034228133,
+          "timed_out": false
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4889,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.025062005280494123,
+          "path_efficiency": 0.06126029276117759,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4890,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.016345927763049876,
+          "path_efficiency": 0.07698898403811756,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4891,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.03889395132795064,
+          "path_efficiency": 0.05287742118754224,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4892,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.007553009055618436,
+          "path_efficiency": 0.060145225532140675,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4893,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.027283573033155012,
+          "path_efficiency": 0.062266668973676366,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4894,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.02030612356922539,
+          "path_efficiency": 0.06357766929183493,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4895,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.05609389511248667,
+          "path_efficiency": 0.0695267137536622,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4896,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.037458847016777735,
+          "path_efficiency": 0.06706976245992002,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4897,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.01926609183148202,
+          "path_efficiency": 0.04561721928879213,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4898,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.014491200551050788,
+          "path_efficiency": 0.1017459438175417,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4899,
+          "success": false,
+          "steps": 150,
+          "final_distance": 0.027457921901804235,
+          "path_efficiency": 0.06814550181422258,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_precise",
+          "seed": 4900,
+          "success": true,
+          "steps": 83,
+          "final_distance": 0.009191468418790557,
+          "path_efficiency": 0.1000913196984227,
+          "timed_out": false
+        }
+      ]
+    },
+    {
+      "task_id": "reach_and_close",
+      "success_rate": 0.0,
+      "mean_steps_on_success": null,
+      "mean_path_efficiency": 0.0,
+      "episodes": [
+        {
+          "task_id": "reach_and_close",
+          "seed": 3259,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.019508995463149235,
+          "path_efficiency": 0.12290582108020802,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3260,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.02316522903589862,
+          "path_efficiency": 0.09826019740296799,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3261,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.028148388592660285,
+          "path_efficiency": 0.06958318518744902,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3262,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.009367999155196455,
+          "path_efficiency": 0.06862305837524696,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3263,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.013189055625441164,
+          "path_efficiency": 0.10812566096544238,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3264,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.020227603745707833,
+          "path_efficiency": 0.07160348923737452,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3265,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.04370401612581656,
+          "path_efficiency": 0.05518814281347971,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3266,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.03369032123222073,
+          "path_efficiency": 0.08271122603986011,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3267,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.008599160366215355,
+          "path_efficiency": 0.09426357048656638,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3268,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.015396774332410596,
+          "path_efficiency": 0.08832871019763201,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3269,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.02905323214775639,
+          "path_efficiency": 0.10146342029702685,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3270,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.07334700529548442,
+          "path_efficiency": 0.07608979937963872,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3271,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.008140532556376454,
+          "path_efficiency": 0.10948265830251921,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3272,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.0211787810630784,
+          "path_efficiency": 0.07860962360286851,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3273,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.06011180187538577,
+          "path_efficiency": 0.07399103842178625,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3274,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.08843441583071954,
+          "path_efficiency": 0.09917616460768537,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3275,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.022246693865628678,
+          "path_efficiency": 0.08778872428545596,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3276,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.02095512772330407,
+          "path_efficiency": 0.1067464460395629,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3277,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.022933968720895783,
+          "path_efficiency": 0.06081781751391251,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3278,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.028436434670569662,
+          "path_efficiency": 0.09274371478223878,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3279,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.012537263991305185,
+          "path_efficiency": 0.10591084797181291,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3280,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.03456539206625509,
+          "path_efficiency": 0.0802583473685325,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3281,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.020920584975013833,
+          "path_efficiency": 0.06704393806247691,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3282,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.03206681437854224,
+          "path_efficiency": 0.09011361020085208,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3283,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.02664107349487033,
+          "path_efficiency": 0.07687746563423509,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3284,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.034486162077957044,
+          "path_efficiency": 0.077782629434767,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3285,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.07666408899157172,
+          "path_efficiency": 0.0514016655722775,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3286,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.0124050678010997,
+          "path_efficiency": 0.11098003904936131,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3287,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.034684533998619115,
+          "path_efficiency": 0.06416064531519294,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3288,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.03205411416062839,
+          "path_efficiency": 0.08778582393215949,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3289,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.04668795801043568,
+          "path_efficiency": 0.06675023547312685,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3290,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.02268989035891632,
+          "path_efficiency": 0.09877957107899026,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3291,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.009730106376012121,
+          "path_efficiency": 0.09426814381750549,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3292,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.011739795117740006,
+          "path_efficiency": 0.08162064471874873,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3293,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.03650414384981287,
+          "path_efficiency": 0.06320309735667137,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3294,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.00217557214748048,
+          "path_efficiency": 0.06520553444599449,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3295,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.020288571371788536,
+          "path_efficiency": 0.08500103979660648,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3296,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.01291288438424321,
+          "path_efficiency": 0.06501057932900302,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3297,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.04269423767295971,
+          "path_efficiency": 0.06917497208155844,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3298,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.013610335561149335,
+          "path_efficiency": 0.09072328254533374,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3299,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.01840790508269327,
+          "path_efficiency": 0.0745498592697521,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3300,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.004111060420724854,
+          "path_efficiency": 0.06814550983313558,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3301,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.018149597535653827,
+          "path_efficiency": 0.07557509595535024,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3302,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.009040506080185386,
+          "path_efficiency": 0.10035995536977153,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3303,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.0112575877850301,
+          "path_efficiency": 0.07090853615888773,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3304,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.020238737073919693,
+          "path_efficiency": 0.08768208071150234,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3305,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.03233845484676734,
+          "path_efficiency": 0.059574132124082774,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3306,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.03301887510029904,
+          "path_efficiency": 0.08612004255693129,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3307,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.028143003744632463,
+          "path_efficiency": 0.06336570410695425,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3308,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.01567509952032727,
+          "path_efficiency": 0.07890320661883037,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3309,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.013094931771998572,
+          "path_efficiency": 0.1126024557437162,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3310,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.004486589819456442,
+          "path_efficiency": 0.0743329915549598,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3311,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.04315975395338646,
+          "path_efficiency": 0.05602377163636281,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3312,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.008719207445978943,
+          "path_efficiency": 0.09605950278707703,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3313,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.04324273656546097,
+          "path_efficiency": 0.05769556972994449,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3314,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.020427423111427243,
+          "path_efficiency": 0.06534600220654299,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3315,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.02996066840739047,
+          "path_efficiency": 0.07152893987838985,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3316,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.02360412382201757,
+          "path_efficiency": 0.09361427230973876,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3317,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.02139574326958088,
+          "path_efficiency": 0.07756283479040126,
+          "timed_out": true
+        },
+        {
+          "task_id": "reach_and_close",
+          "seed": 3318,
+          "success": false,
+          "steps": 180,
+          "final_distance": 0.015752218810803114,
+          "path_efficiency": 0.10692195709968755,
+          "timed_out": true
+        }
+      ]
+    }
+  ]
+}
