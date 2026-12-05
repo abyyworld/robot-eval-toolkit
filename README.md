@@ -16,10 +16,15 @@ git clone https://github.com/abyyworld/robot-eval-toolkit
 cd robot-eval-toolkit
 make install      # venv + numpy, pyyaml, pytest, ruff
 make test         # 80 tests, about 10 s
-make results      # regenerates everything in results/, about 20 s on a laptop CPU
+make results      # regenerates everything in results/, under a minute on a laptop CPU
 ```
 
 Python 3.10 or newer. Runtime dependencies are numpy and pyyaml only.
+
+Regenerated results are byte-identical to the committed ones; this was checked
+with Python 3.10 / numpy 2.2 and Python 3.12 / numpy 2.5. The calibration JSON is
+rounded to six significant digits because the last digits of long sums vary
+between numpy builds.
 
 ## What is in it
 

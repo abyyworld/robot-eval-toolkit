@@ -357,6 +357,24 @@ def render(results: dict) -> str:
     return "\n".join(lines)
 
 
+def _rounded(obj, digits: int = 6):
+    """Round floats so the JSON does not change with the numpy or Python build.
+
+    Exact enumeration sums many terms; the summation order (and so the last
+    digits) differs between numpy versions, and so does the resampling behind
+    the bootstrap (seen at the seventh significant digit). Six significant
+    digits keep every reported number, keep tiny probabilities visible, and
+    remove that noise.
+    """
+    if isinstance(obj, float):
+        return float(f"{obj:.{digits}g}")
+    if isinstance(obj, dict):
+        return {k: _rounded(v, digits) for k, v in obj.items()}
+    if isinstance(obj, list | tuple):
+        return [_rounded(v, digits) for v in obj]
+    return obj
+
+
 def main() -> None:
     t0 = time.time()
     results = {
@@ -367,7 +385,7 @@ def main() -> None:
         "multiplicity": multiplicity_study(),
     }
     OUT.mkdir(exist_ok=True)
-    (OUT / "stats_calibration.json").write_text(json.dumps(results, indent=2) + "\n")
+    (OUT / "stats_calibration.json").write_text(json.dumps(_rounded(results), indent=2) + "\n")
     (OUT / "stats_calibration.md").write_text(render(results))
     print(f"wrote results/stats_calibration.* in {time.time() - t0:.0f} s", file=sys.stderr)
 

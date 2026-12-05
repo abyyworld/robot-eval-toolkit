@@ -121,8 +121,10 @@ class NoisyScriptedPolicy(ScriptedPolicy):
 
     def act(self, observation: dict[str, np.ndarray]) -> np.ndarray:
         action = super().act(observation)
-        # Corrupt only the joint deltas; the gripper decision stays correct, so
-        # the degradation is purely in control precision.
+        # Corrupt only the joint deltas. The gripper command is not perturbed
+        # directly, but it still follows the parent's rule (close when the
+        # joint-space error over all 7 joints is below 0.15 rad), so joint noise
+        # can delay or prevent closing. See the README limitations.
         action[:7] = np.clip(
             action[:7] + self._rng.normal(0, self.noise, 7),
             -self.action_limit,
