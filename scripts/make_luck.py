@@ -187,7 +187,7 @@ def draw(s, t):
             s.rect(90, 400, 1100, 235, CARD, 18, b)
         if b > 0.5:
             clean, noisy = int(CLEAN.success_vector.sum()), int(A.success_vector.sum())
-            s.text(640, 445, "a change that really is worse: adding the noise at all", 32, MUTED,
+            s.text(640, 445, "a change that really is worse: adding this much noise", 32, MUTED,
                    anchor="mm")
             mark_w = s.width("fail. caught.", 66, True)
             x = 640 - (mark_w + 66) / 2
